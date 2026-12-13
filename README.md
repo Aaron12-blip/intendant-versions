@@ -2,7 +2,9 @@
 
 Intendant organise et surveille ton PC : il repère les doublons et les fichiers volumineux, range tes dossiers en pouvant tout annuler, et montre en direct l'état de ta machine.
 
-Ce dépôt ne contient que les installateurs pour Windows.
+[Voir la vidéo de présentation](intendant-presentation.mp4) (40 secondes, avec le son)
+
+Ce dépôt contient les installateurs pour Windows et cette vidéo.
 
 ## Installer
 
